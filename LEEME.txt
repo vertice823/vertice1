@@ -1,0 +1,31 @@
+CAPTURAS DEL PORTFOLIO
+======================
+
+Deja aquí las capturas con EXACTAMENTE estos nombres:
+
+  ias-florida.jpg     ->  https://iceboxairsystems.github.io/IAS-Florida-8/
+  gng-painting.jpg    ->  https://gngpainting.services
+
+Especificaciones:
+  · Ancho: 1600 px  ·  Alto: 1000 px  ·  Proporción 16:10
+  · Formato: .jpg (o .webp si cambias también la extensión en index.html)
+  · Peso: por debajo de 250 KB cada una
+  · Captura la parte de arriba de la web (lo que se ve sin hacer scroll),
+    no la página entera: en una tarjeta pequeña una captura larga no se lee.
+  · Con la ventana del navegador a 1440 px de ancho, para que se vea la
+    version de escritorio.
+
+Si falta algun archivo no pasa nada: la tarjeta muestra la maqueta abstracta
+de reserva, con el color de fondo real de cada web.
+
+PARA ANADIR UN TERCER PROYECTO
+==============================
+Copia en index.html un bloque <a class="work"> entero y cambia: el href, el
+dominio de la barra, el src y alt de la imagen, el sector, el nombre y la
+linea de caracteristicas. Con 3 proyectos la ultima tarjeta queda sola en su
+fila; si prefieres evitarlo, ensena 2 o 4.
+
+LOGOS DE CLIENTES (carpeta logos/)
+==================================
+Solo si vas a usar la franja de logotipos. SVG o PNG con fondo transparente,
+unos 200 px de alto. Pide permiso al cliente antes de publicar su logo.
