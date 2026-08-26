@@ -1,0 +1,52 @@
+CÓMO RECIBIR LOS MENSAJES EN TU CORREO
+======================================
+
+Ya está configurado para enviar a: verticeestudios10@gmail.com
+
+QUÉ TIENES QUE HACER (una sola vez)
+-----------------------------------
+1. Publica la web (Netlify, GitHub Pages, Hostinger... da igual, funciona en todos).
+2. Entra en tu propia web y rellena el formulario TÚ MISMO con datos de prueba.
+3. Recibirás en tu Gmail un correo de FormSubmit con un enlace de activación.
+   PÚLSALO. Sin ese clic no llega nada más.
+4. Vuelve a enviar el formulario. Ahora sí te llega el mensaje completo.
+
+A partir de ahí, cada solicitud llega sola con: nombre, email, teléfono,
+qué necesita y el mensaje.
+
+IMPORTANTE
+----------
+· Mira en la carpeta de SPAM las primeras veces. Márcalo como "no es spam"
+  y ya no vuelve a pasar.
+· El límite gratuito es de 50 envíos al mes. De sobra para empezar.
+· Al responder al correo, la respuesta va directa al cliente.
+
+SI QUIERES OCULTAR TU EMAIL DEL CÓDIGO
+--------------------------------------
+Ahora mismo tu correo aparece en el código de la web, así que los robots
+que rastrean internet pueden encontrarlo y mandarte spam.
+
+Después de activar, FormSubmit te da un código aleatorio para usar en su
+lugar. Lo encuentras en el correo de activación. Cuando lo tengas, en
+index.html cambia:
+
+    const MI_CORREO = "verticeestudios10@gmail.com";
+
+por:
+
+    const MI_CORREO = "tucodigoaleatorio";
+
+Funciona igual pero tu email deja de estar a la vista.
+
+SI ALGÚN DÍA QUIERES CAMBIAR DE MÉTODO
+--------------------------------------
+Al final de index.html, en el <script>, la línea:
+
+    const FORM_MODO = "formsubmit";
+
+admite tres valores:
+  "formsubmit" → el actual, sin cuenta, funciona en cualquier alojamiento
+  "web3forms"  → alternativa; consigue tu clave gratis en web3forms.com
+                 y pégala en WEB3FORMS_KEY (250 envíos al mes)
+  "netlify"    → solo si publicas en Netlify Y activas el aviso en
+                 Site configuration > Forms > Form notifications

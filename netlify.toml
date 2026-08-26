@@ -1,0 +1,73 @@
+# ─────────────────────────────────────────────────────────────
+# Vértice Studio — configuración de Netlify
+# Sitio estático: no hay proceso de compilación.
+# ─────────────────────────────────────────────────────────────
+
+[build]
+  publish = "."
+  command = ""
+
+# Redirecciones útiles (accesos directos y URLs limpias)
+[[redirects]]
+  from = "/presupuesto"
+  to = "/#contacto"
+  status = 301
+
+[[redirects]]
+  from = "/precios"
+  to = "/#planes"
+  status = 301
+
+[[redirects]]
+  from = "/gracias"
+  to = "/gracias.html"
+  status = 301
+
+[[redirects]]
+  from = "/aviso-legal"
+  to = "/legal.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacidad"
+  to = "/legal.html#privacidad"
+  status = 301
+
+# Cabeceras de seguridad y rendimiento
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Compresión y optimización de assets
+[build.processing]
+  skip_processing = false
+[build.processing.css]
+  bundle = true
+  minify = true
+[build.processing.js]
+  bundle = true
+  minify = true
+[build.processing.html]
+  pretty_urls = true
+[build.processing.images]
+  compress = true
